@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Multimedia Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="ambiente-oscuro">
+
+    <nav class="barra-navegacion">
+        <div class="contenedor-enlaces">
+            <a href="#" class="item-nav">Inicio</a>
+            <a href="#" class="item-nav">Servicios</a>
+            <a href="#" class="item-nav">Contacto</a>
+        </div>
+    </nav>
+
+    <main class="escenario">
+        <header class="cabecera">
+            <h1 class="titulo-gradiente">Programación Multimedial</h1>
+            <div class="linea-decorativa"></div>
+        </header>
+
+        <section class="tarjeta-cristal">
+            <h3 class="etiqueta">Controles</h3>
+            <div class="panel-acciones">
+                <button class="boton-interactivo azul" onclick="mensaje()">Saludar</button>
+                <button class="boton-interactivo ambiente" onclick="cambiarColor()">Cambiar Ambiente</button>
+            </div>
+        </section>
+
+        <section class="tarjeta-cristal">
+            <h3 class="etiqueta">Tareas</h3>
+            <div class="input-grupo">
+                <input type="text" id="tarea" placeholder="¿Qué sigue hoy?">
+                <button class="boton-circular" onclick="agregar()">+</button>
+            </div>
+            <ul id="lista" class="lista-suave"></ul>
+        </section>
+
+        <section class="tarjeta-cristal">
+            <h3 class="etiqueta">Registro</h3>
+            <form onsubmit="return validar()" class="formulario">
+                <div class="campo">
+                    <input type="text" id="nombre" placeholder="Nombre completo">
+                </div>
+                <div class="campo">
+                    <input type="email" id="correo" placeholder="Correo electrónico">
+                </div>
+                <button type="submit" class="boton-registro-animado">Finalizar Registro</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
